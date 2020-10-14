@@ -13,6 +13,15 @@ Welcome to the simple_sip_server wiki!
   * https://tools.ietf.org/html/rfc4566
   * https://webrtchacks.com/anatomy-webrtc-sdp/
   * https://webrtcglossary.com/sdp/
+* STUN
+  * https://www.3cx.com/blog/voip-howto/stun-details/
+  * https://tools.ietf.org/html/rfc5389
+  * http://www.stunprotocol.org/
+  * https://github.com/balena/stun-msg
+  * https://github.com/alhasanmridha/stun
+  * https://github.com/jselbie/stunserver
+* TURN
+  * https://pkgs.alpinelinux.org/package/edge/community/x86/coturn
 * https://webrtcglossary.com/ortc/
 * https://bloggeek.me/webrtc-server/
 * UDP fragmentation
