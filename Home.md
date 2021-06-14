@@ -48,6 +48,7 @@ Welcome to the simple_sip_server wiki!
   * Proxy accepts requests and forwards to endpoint.
   * SIP between UA and proxy
   * SIP between gateways.
+* UC - Unified Communications
 * UA - User Agent. SIP End device.
 * H.323 - Signal and control protocol
   * Usually uses TCP/UDP 1718 to 1720
@@ -87,3 +88,4 @@ Welcome to the simple_sip_server wiki!
 
 
 Project ArcDoc [Architecture Documentation](arc_doc)
+
