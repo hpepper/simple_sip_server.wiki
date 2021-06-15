@@ -27,6 +27,9 @@ Welcome to the simple_sip_server wiki!
 * UDP fragmentation
   * https://wiki.4psa.com/display/KB/How+to+deal+with+fragmented+UDP+packets
 
+Terms:
+  * https://serverfault.com/questions/517769/voip-network-components-difference-between-signaling-gateway-media-gateway-so
+
 ## Vocabulary
 
 * VoIP -
