@@ -9,8 +9,10 @@ Welcome to the simple_sip_server wiki!
   * SIP: https://tools.ietf.org/html/rfc3261
     * 9 canceling a request
   * https://www.ecg.co/blog/125-sip-and-fragments-together-forever
-* SDP:
+* SDP - Session Description protocol:
+  * Seems to be a sub message to SIP(TODO which request)
   * https://tools.ietf.org/html/rfc4566
+  * https://andrewjprokop.wordpress.com/2013/09/30/understanding-session-description-protocol-sdp/
   * https://webrtchacks.com/anatomy-webrtc-sdp/
   * https://webrtcglossary.com/sdp/
 * STUN
