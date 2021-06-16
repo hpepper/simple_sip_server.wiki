@@ -5,6 +5,7 @@ Welcome to the simple_sip_server wiki!
 ## References
 
 * [VoIP protocols](https://en.wikipedia.org/wiki/Category:VoIP_protocols)
+* https://webrtcglossary.com/
 
 * SIP
   * https://tools.ietf.org/html/rfc3261
@@ -32,6 +33,8 @@ Welcome to the simple_sip_server wiki!
 * https://bloggeek.me/webrtc-server/
 * UDP fragmentation
   * https://wiki.4psa.com/display/KB/How+to+deal+with+fragmented+UDP+packets
+* ICE
+  * https://webrtcglossary.com/ice/
 
 Terms:
   * https://serverfault.com/questions/517769/voip-network-components-difference-between-signaling-gateway-media-gateway-so
