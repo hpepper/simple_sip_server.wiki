@@ -20,14 +20,14 @@ Welcome to the simple_sip_server wiki!
   * https://andrewjprokop.wordpress.com/2013/09/30/understanding-session-description-protocol-sdp/
   * https://webrtchacks.com/anatomy-webrtc-sdp/
   * https://webrtcglossary.com/sdp/
-* STUN
+* STUN - returns external IP address
   * https://www.3cx.com/blog/voip-howto/stun-details/
   * https://tools.ietf.org/html/rfc5389
   * http://www.stunprotocol.org/
   * https://github.com/balena/stun-msg
   * https://github.com/alhasanmridha/stun
   * https://github.com/jselbie/stunserver
-* TURN
+* TURN - relays media
   * https://pkgs.alpinelinux.org/package/edge/community/x86/coturn
 * https://webrtcglossary.com/ortc/
 * https://bloggeek.me/webrtc-server/
@@ -35,6 +35,8 @@ Welcome to the simple_sip_server wiki!
   * https://wiki.4psa.com/display/KB/How+to+deal+with+fragmented+UDP+packets
 * ICE
   * https://webrtcglossary.com/ice/
+* WebRTC - Web Real-Time Communication
+  * https://en.wikipedia.org/wiki/WebRTC
 
 Terms:
   * https://serverfault.com/questions/517769/voip-network-components-difference-between-signaling-gateway-media-gateway-so
