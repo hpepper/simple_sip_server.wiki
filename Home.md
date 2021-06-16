@@ -9,6 +9,7 @@ Welcome to the simple_sip_server wiki!
   * SIP: https://tools.ietf.org/html/rfc3261
     * 9 canceling a request
   * https://www.ecg.co/blog/125-sip-and-fragments-together-forever
+  * https://support.yeastar.com/hc/en-us/articles/360009806434-Brief-Introduction-of-SIP-and-SDP-Protocol-
   * sip-tester
 * SDP - Session Description protocol:
   * Seems to be a sub message to SIP(TODO which request (as options to the invite?))
