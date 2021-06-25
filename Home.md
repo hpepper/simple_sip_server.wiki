@@ -38,9 +38,12 @@ Welcome to the simple_sip_server wiki!
 * WebRTC - Web Real-Time Communication
   * https://en.wikipedia.org/wiki/WebRTC
   * https://webrtc.org/
+  * (setting up a session)[https://www.twilio.com/docs/stun-turn/faq]
 
 Terms:
   * https://serverfault.com/questions/517769/voip-network-components-difference-between-signaling-gateway-media-gateway-so
+
+
 
 Projects:
 
