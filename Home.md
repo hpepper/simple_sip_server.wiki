@@ -42,6 +42,10 @@ Welcome to the simple_sip_server wiki!
 Terms:
   * https://serverfault.com/questions/517769/voip-network-components-difference-between-signaling-gateway-media-gateway-so
 
+Projects:
+
+* https://github.com/onmyway133/awesome-voip
+
 ## Vocabulary
 
 * VoIP -
